@@ -9,7 +9,7 @@ const SOURCES={
 const STANDARD_CHECKS=['先介绍自己、核对身份、解释任务并取得同意。','有针对性地询问或检查，并说明需要排除的危险信号。','英语汇报有清晰的问题表述、相关阳性与阴性证据。','区分最可能诊断、重要鉴别和下一步检查的目的。','处理按紧急程度排序，解释何时需要上级或多学科协助。','询问患者/家属关注点，核实理解并给出随访或安全网。'];
 function make(id,subject,type,title,en,sourceKey,locator,diagnosis,stem,history,findings,viva,checks,safety){
   const source={...SOURCES[sourceKey],locator};
-  return {id,subject,type,title,en,source,priority:source.priority,diagnosis,stem,history,findings,viva,checks:checks??STANDARD_CHECKS,safety,minutes:type==='short'?20:55,adaptation:'按原资料中的主题重新编写；病史、体征、提问和核对清单含教学模拟补充。不是原题全文或已核验的标准答案。',verification:'训练清单；治疗细节尚未逐项按当前指南核验。',cantonese:type==='short'?'你好，我想帮你做一个相关嘅身体检查。我会先解释步骤，如果有唔舒服请即刻话我知，可以吗？':'你好，我係负责同你倾病情嘅医生。今日最令你担心嘅係咩？可唔可以由最开始唔舒服嗰阵讲起？',presentation:'This patient presents with … The key positive findings are … Relevant negative findings include … My main clinical impression is … I would prioritise …'};
+  return {id,subject,type,title,en,source,priority:source.priority,diagnosis,stem,history,findings,viva,checks:checks??STANDARD_CHECKS,safety,minutes:type==='short'?20:55,adaptation:'按原资料中的主题重新编写；病史、体征、提问和核对清单含教学模拟补充。不是原题全文或已核验的标准答案。',verification:'完整参考答案另附来源及适用范围；诊疗原则已与所列公开来源核对，非官方评分表或香港统一处方。',cantonese:type==='short'?'你好，我想帮你做一个相关嘅身体检查。我会先解释步骤，如果有唔舒服请即刻话我知，可以吗？':'你好，我係负责同你倾病情嘅医生。今日最令你担心嘅係咩？可唔可以由最开始唔舒服嗰阵讲起？',presentation:'This patient presents with … The key positive findings are … Relevant negative findings include … My main clinical impression is … I would prioritise …'};
 }
 export const CASES=[
 make('med-s01','Medicine','short','活动后气促的心脏查体','A focused cardiovascular examination','medShort','Day 1 / Station 1','二尖瓣狭窄合并反流',

@@ -3,3 +3,5 @@
 @media(min-width:720px){body{background:#e9ede3}#app{max-width:640px;min-height:100dvh;margin:auto;background:var(--bg);box-shadow:0 0 60px #263c2b08}header{padding-top:30px}main{padding-left:32px;padding-right:32px}.intro{padding-top:8px}.task{padding:21px}.bottom-nav{border-left:1px solid var(--line);border-right:1px solid var(--line)}}
 @media(max-width:360px){main{padding-left:16px;padding-right:16px}header{padding-left:16px;padding-right:16px}.status{font-size:9px}h1{font-size:27px}.task-meta{font-size:9px}.hero{padding:19px}.ratings{gap:6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.answer-panel{margin:24px 0}.answer-block summary{font-size:12px;line-height:1.7;gap:12px}.answer-block .reveal-content{font-size:13px;line-height:1.95;overflow-wrap:anywhere}.answer-block .reveal-content li{margin-bottom:12px}.english-answer{background:#edf1e6;border-left:3px solid #8ca17a;padding:14px;border-radius:0 10px 10px 0;font-size:13px;line-height:1.85}.answer-question{font-weight:650;margin-bottom:14px;color:var(--ink)}.answer-block a{overflow-wrap:anywhere}.answer-panel .small-heading{margin-top:18px}
