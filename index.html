@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8f2">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="description" content="每天一组病例，循序回顾。支持离线使用的 LMCHK Part 3 个人复习工具。">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>临床随行 · LMCHK Part 3</title>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="storage-warning" role="alert" hidden>本次更改尚未保存。请先导出备份，并检查浏览器储存空间。</div>
+  <noscript>请启用 JavaScript 以使用离线病例和复习记录。</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
